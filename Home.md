@@ -78,7 +78,7 @@ https://youtu.be/44vWgvT_wQc
 
 # DISCHARGE
 
-``template:
+`template:
   - sensor:
     - name: "energypack_pack_power_export"
       unique_id: energypack_pack_power_export
@@ -93,11 +93,11 @@ https://youtu.be/44vWgvT_wQc
       availability: "{{
             [ states('sensor.energypack_pack_power')
             ] | map('is_number') | min
-          }}" ``
+          }}" `
 
   
 # CHARGE
-      
+ `     
     - name: "energypack_pack_power_import"
       unique_id: energypack_pack_power_import
       unit_of_measurement: 'W'
