@@ -8,14 +8,15 @@ The integration of Daly2MQTT in HomeAssistant has changed fundamentally. SoftWar
 https://youtu.be/44vWgvT_wQc
 
 
-**2. Daly2MQTT must be installed and configured.**
-
-![22](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/26f63cbd-180f-462d-bcac-364ecc8eaca3)
+**2. Daly2MQTT must be installed and MQTT must be configured.**
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/69f46345-8cbe-42f4-8cad-253fe70b6003)
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/ab4b21bc-165e-43c0-9a23-e7072516b8a8)
 
 
 **3. There must be data in the WebUI.**
 
-![1](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/4ec92c22-4257-43e9-8e20-807fb53b9786)
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/0187832d-3519-4345-9a91-1be729ddd52a)
+
 
 
 
@@ -27,18 +28,19 @@ https://youtu.be/44vWgvT_wQc
 
 **1. Check whether data is available in the WebUI!!**
 
-![1](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/0d8af572-d1cc-41d6-a594-e7b5b206ce8a)
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/0187832d-3519-4345-9a91-1be729ddd52a)
 
+**2. Go to Settings
 
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/d9b4440b-bcd1-4c74-a9c6-162ec3190f36)
 
+**3. Go to Configure and click HA Discovery on
 
-**2. Go to the address bar of the browser in WebUI and enter http://WebUI-IP/set?ha**
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/4e3eb596-0e10-4515-b3e0-cd590984c38f)
 
-![2](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/28a3eb8f-7bd0-4cdd-ab2b-a6df941eaf13)
-![3](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/9bbb4835-bbf8-478f-a668-0252e4eaad33)
+**4. Click Save settings, the ESP will do a reboot
 
-
-
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/d59387c0-05c5-4d4b-b7ba-d26d52124b56)
 
 
 # Display in HomeAssistant
@@ -51,14 +53,10 @@ https://youtu.be/44vWgvT_wQc
 
 
 
-
-
 **2. The device itself**
 
-![5](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/ea4a8afd-cce9-4057-9827-83a954fd8184)
-![6](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/83a72d18-374f-4198-95c1-265e4bc5bc33)
-
-
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/6ed34ef5-ebd0-4323-816e-677f47627838)
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/4e4df65a-9c6b-429c-94df-afa572d82970)
 
 
 **3. In the dashboard**
@@ -66,7 +64,7 @@ https://youtu.be/44vWgvT_wQc
 ![7](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/099ed0c4-936b-43ed-a250-cca0ae1c7c39)
 
 
-If there no data in the dashboard, reboot system!!!
+If there no data in the dashboard, reboot Home Assistant!!!
 
 thanks to @Jarnsen for the work!!!
 
