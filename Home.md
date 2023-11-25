@@ -75,8 +75,9 @@ https://youtu.be/44vWgvT_wQc
 
 **1. Go to the configuration.yaml and create the following template sensors. Adapt it to your circumstances. The sensor you are accessing is Pack_Power. From this you create charged and discharged in W**
 
-`
+
 # DISCHARGE
+`
 template:
   - sensor:
     - name: "energypack_pack_power_export"
@@ -92,10 +93,10 @@ template:
       availability: "{{
             [ states('sensor.energypack_pack_power')
             ] | map('is_number') | min
-          }}"
+          }}"`
   
 # CHARGE
-      
+`      
     - name: "energypack_pack_power_import"
       unique_id: energypack_pack_power_import
       unit_of_measurement: 'W'
