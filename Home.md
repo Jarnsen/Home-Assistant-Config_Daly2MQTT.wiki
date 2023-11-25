@@ -78,9 +78,9 @@ https://youtu.be/44vWgvT_wQc
 
 # DISCHARGE
 
-`template:`
-  `- sensor:`
-    `- name: "energypack_pack_power_export"`
+`template:
+  `- sensor:
+    `- name: "energypack_pack_power_export"
       `unique_id: energypack_pack_power_export`
       `unit_of_measurement: 'W'`
       `device_class: power`
