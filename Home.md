@@ -64,8 +64,9 @@ https://youtu.be/44vWgvT_wQc
 
 **3. In the dashboard**
 
-![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/a921c7ac-8744-414a-b6fd-441b35a8ff8b)
-![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/9b001fc1-958d-42b5-a42c-14f20f2fe29e)
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/0f729f3e-8cc0-4cfb-a3b5-f8239f9de432)
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/16333dbe-aa9e-4a9f-8523-c5366e844af0)
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/41c3349c-3f63-453a-8ee7-7618740526b9)
 
 If there no data in the dashboard, reboot Home Assistant!!!
 
