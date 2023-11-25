@@ -30,15 +30,17 @@ https://youtu.be/44vWgvT_wQc
 
 ![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/0187832d-3519-4345-9a91-1be729ddd52a)
 
-**2. Go to Settings
+**2. Go to Settings**
 
 ![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/d9b4440b-bcd1-4c74-a9c6-162ec3190f36)
 
-**3. Go to Configure and click HA Discovery on
+**3. Go to Configure and click HA Discovery on**
 
 ![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/4e3eb596-0e10-4515-b3e0-cd590984c38f)
 
-**4. Click Save settings, the ESP will do a reboot
+**4. Click Save settings, the ESP will do a reboot**
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/07547bd2-6d9d-47fa-84d8-c7485a7422f2)
+
 
 ![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/d59387c0-05c5-4d4b-b7ba-d26d52124b56)
 
@@ -55,14 +57,15 @@ https://youtu.be/44vWgvT_wQc
 
 **2. The device itself**
 
-![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/6ed34ef5-ebd0-4323-816e-677f47627838)
-![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/4e4df65a-9c6b-429c-94df-afa572d82970)
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/b9fbe9a3-2575-40ac-9549-de28e991f565)
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/b7c8ab03-291e-4206-99d9-a1f889d2c42d)
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/84f7c646-b8ca-4adc-bebb-3d64f328e86e)
 
 
 **3. In the dashboard**
 
-![7](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/099ed0c4-936b-43ed-a250-cca0ae1c7c39)
-
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/a921c7ac-8744-414a-b6fd-441b35a8ff8b)
+![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/9b001fc1-958d-42b5-a42c-14f20f2fe29e)
 
 If there no data in the dashboard, reboot Home Assistant!!!
 
