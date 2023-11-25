@@ -75,16 +75,13 @@ https://youtu.be/44vWgvT_wQc
 
 **1. Go to the configuration.yaml and create the following template sensors. Adapt it to your circumstances. The sensor you are accessing is Pack_Power. From this you create charged and discharged in W**
 
-`template:
-  - sensor:
-###########
-# Berechnung Einspeißung in W
-###########
-      
+
+`     
 ###########
 # DISCHARGE
 ###########
-      
+template:
+  - sensor:      
     - name: "energypack2_pack_power_export"
       unique_id: energypack2_pack_power_export
       unit_of_measurement: 'W'
@@ -118,8 +115,8 @@ https://youtu.be/44vWgvT_wQc
       availability: "{{
             [ states('sensor.energypack2_pack_power')
             ] | map('is_number') | min
-          }}"`
-
+          }}"
+`
 
 **2. Go to settings, devices, helper and create one for charge and one for discharge**
 ![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/098eb164-f1a4-4bf2-b31e-d9089e4f003a)
