@@ -77,7 +77,7 @@ https://youtu.be/44vWgvT_wQc
 
 `  
 template:
-  - sensor:
+  sensor:
 `
 # DISCHARGE
 
