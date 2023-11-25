@@ -76,7 +76,7 @@ https://youtu.be/44vWgvT_wQc
 **1. Go to the configuration.yaml and create the following template sensors. Adapt it to your circumstances. The sensor you are accessing is Pack_Power. From this you create charged and discharged in W**
 
 `  template:
-    - sensor:
+     - sensor:
 `
 # DISCHARGE
 
