@@ -86,14 +86,14 @@ https://youtu.be/44vWgvT_wQc
       device_class: power
       state: >-
         {% if (states('sensor.energypack_pack_power'))|float(0) < 0 %}
-        {{ (states('sensor.energypack_pack_power'))|float(0) * -1 }}
+          {{ (states('sensor.energypack_pack_power'))|float(0) * -1 }}
         {% else %}
-        {{ 0 }}
+          {{ 0 }}
         {% endif %}
       availability: "{{
             [ states('sensor.energypack_pack_power')
             ] | map('is_number') | min
-          }}"
+          }}" ``
 
   
 # CHARGE
