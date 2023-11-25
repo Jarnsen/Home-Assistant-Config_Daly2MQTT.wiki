@@ -93,7 +93,8 @@ template:
       availability: "{{
             [ states('sensor.energypack_pack_power')
             ] | map('is_number') | min
-          }}"`
+          }}"
+`
   
 # CHARGE
 `      
