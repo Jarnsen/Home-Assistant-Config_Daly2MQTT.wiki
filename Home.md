@@ -75,51 +75,50 @@ https://youtu.be/44vWgvT_wQc
 
 **1. Go to the configuration.yaml and create the following template sensors. Adapt it to your circumstances. The sensor you are accessing is Pack_Power. From this you create charged and discharged in W**
 
-`template:`
-  `- sensor:`
-`###########`
-`# Berechnung Einspeißung in W`
-`###########`
+`template:
+  - sensor:
+###########
+# Berechnung Einspeißung in W
+###########
       
-`###########`
-`# DISCHARGE`
-`###########`
+###########
+# DISCHARGE
+###########
       
-    `- name: "energypack2_pack_power_export"`
-      `unique_id: energypack2_pack_power_export`
-      `unit_of_measurement: 'W'`
-      `device_class: power`
-      `state: >-`
-          `{% if (states('sensor.energypack2_pack_power'))|float(0) < 0 %}`
-            `{{ (states('sensor.energypack2_pack_power'))|float(0) * -1 }}`
-          `{% else %}`
-            `{{ 0 }}`
-          `{% endif %}`
-      `availability: "{{`
-            `[ states('sensor.energypack2_pack_power')`
-            `] | map('is_number') | min`
-          `}}"`
-  
-`#sensor.daly2mqtt_pack_power`
+    - name: "energypack2_pack_power_export"
+      unique_id: energypack2_pack_power_export
+      unit_of_measurement: 'W'
+      device_class: power
+      state: >-
+          {% if (states('sensor.energypack2_pack_power'))|float(0) < 0 %}
+            {{ (states('sensor.energypack2_pack_power'))|float(0) * -1 }}
+          {% else %}
+            {{ 0 }}
+          {% endif %}
+      availability: "{{
+            [ states('sensor.energypack2_pack_power')
+            ] | map('is_number') | min
+          }}"
+ 
 
-`###########`
-`# CHARGE`
-`###########`
+###########
+# CHARGE
+###########
       
-    `- name: "energypack2_pack_power_import"`
-      `unique_id: energypack2_pack_power_import`
-      `unit_of_measurement: 'W'`
-      `device_class: power`
-      `state: >-`
-          `{% if (states('sensor.energypack2_pack_power'))|float(0) > 0 %}`
-            `{{ states('sensor.energypack2_pack_power')|float(0) }}`
-          `{% else %}`
-            `{{ 0 }}`
-          `{% endif %}`
-      `availability: "{{`
-            `[ states('sensor.energypack2_pack_power')`
-            `] | map('is_number') | min`
-          `}}"`
+    - name: "energypack2_pack_power_import"
+      unique_id: energypack2_pack_power_import
+      unit_of_measurement: 'W'
+      device_class: power
+      state: >-
+          {% if (states('sensor.energypack2_pack_power'))|float(0) > 0 %}
+            {{ states('sensor.energypack2_pack_power')|float(0) }}
+          {% else %}
+            {{ 0 }}
+          {% endif %}
+      availability: "{{
+            [ states('sensor.energypack2_pack_power')
+            ] | map('is_number') | min
+          }}"`
 
 
 **2. Go to settings, devices, helper and create one for charge and one for discharge**
