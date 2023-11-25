@@ -68,58 +68,59 @@ https://youtu.be/44vWgvT_wQc
 ![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/16333dbe-aa9e-4a9f-8523-c5366e844af0)
 ![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/41c3349c-3f63-453a-8ee7-7618740526b9)
 
-If there no data in the dashboard, reboot Home Assistant!!!
+# If there no data in the dashboard, reboot Home Assistant!!!
 
 
 # Daly does not provide charged and discharged energy sensors. But we can do this ourselves very quickly.
 
 **1. Go to the configuration.yaml and create the following template sensors. Adapt it to your circumstances. The sensor you are accessing is Pack_Power. From this you create charged and discharged in W**
 
-`template:
-  - sensor:
-###########
-# Berechnung Einspeißung in W
-###########
+`template:`
+  `- sensor:`
+`###########`
+`# Berechnung Einspeißung in W`
+`###########`
       
-###########
-# DISCHARGE
-###########
+`###########`
+`# DISCHARGE`
+`###########`
       
-    - name: "energypack2_pack_power_export"
-      unique_id: energypack2_pack_power_export
-      unit_of_measurement: 'W'
-      device_class: power
-      state: >-
-          {% if (states('sensor.energypack2_pack_power'))|float(0) < 0 %}
-            {{ (states('sensor.energypack2_pack_power'))|float(0) * -1 }}
-          {% else %}
-            {{ 0 }}
-          {% endif %}
-      availability: "{{
-            [ states('sensor.energypack2_pack_power')
-            ] | map('is_number') | min
-          }}"
+    `- name: "energypack2_pack_power_export"`
+      `unique_id: energypack2_pack_power_export`
+      `unit_of_measurement: 'W'`
+      `device_class: power`
+      `state: >-`
+          `{% if (states('sensor.energypack2_pack_power'))|float(0) < 0 %}`
+            `{{ (states('sensor.energypack2_pack_power'))|float(0) * -1 }}`
+          `{% else %}`
+            `{{ 0 }}`
+          `{% endif %}`
+      `availability: "{{`
+            `[ states('sensor.energypack2_pack_power')`
+            `] | map('is_number') | min`
+          `}}"`
   
-#sensor.daly2mqtt_pack_power
+`#sensor.daly2mqtt_pack_power`
 
-###########
-# CHARGE
-###########
+`###########`
+`# CHARGE`
+`###########`
       
-    - name: "energypack2_pack_power_import"
-      unique_id: energypack2_pack_power_import
-      unit_of_measurement: 'W'
-      device_class: power
-      state: >-
-          {% if (states('sensor.energypack2_pack_power'))|float(0) > 0 %}
-            {{ states('sensor.energypack2_pack_power')|float(0) }}
-          {% else %}
-            {{ 0 }}
-          {% endif %}
-      availability: "{{
-            [ states('sensor.energypack2_pack_power')
-            ] | map('is_number') | min
-          }}"`
+    `- name: "energypack2_pack_power_import"`
+      `unique_id: energypack2_pack_power_import`
+      `unit_of_measurement: 'W'`
+      `device_class: power`
+      `state: >-`
+          `{% if (states('sensor.energypack2_pack_power'))|float(0) > 0 %}`
+            `{{ states('sensor.energypack2_pack_power')|float(0) }}`
+          `{% else %}`
+            `{{ 0 }}`
+          `{% endif %}`
+      `availability: "{{`
+            `[ states('sensor.energypack2_pack_power')`
+            `] | map('is_number') | min`
+          `}}"`
+
 
 **2. Go to settings, devices, helper and create one for charge and one for discharge**
 ![image](https://github.com/Jarnsen/Home-Assistant-Config_Daly2MQTT/assets/15807572/098eb164-f1a4-4bf2-b31e-d9089e4f003a)
