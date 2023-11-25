@@ -78,7 +78,7 @@ https://youtu.be/44vWgvT_wQc
 
 # DISCHARGE
 
-`template:
+template:
   - sensor:
     - name: "energypack_pack_power_export"
       unique_id: energypack_pack_power_export
@@ -110,7 +110,7 @@ https://youtu.be/44vWgvT_wQc
       availability: "{{
             [ states('sensor.energypack_pack_power')
             ] | map('is_number') | min
-          }}"`
+          }}"
 
 
 **2. Go to settings, devices, helper and create one for charge and one for discharge**
